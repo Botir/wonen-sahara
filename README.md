@@ -6,7 +6,7 @@ A cat, a flying carpet, and a Morocco that weaves itself from silk ahead of you.
 
 **[Play it in the browser](https://claude.ai/artifact/V3VWumvKWBSHimTuggVNuP)**
 
-Built with Claude Opus 5.6 in Claude Code.
+Built with Claude Opus 5.6 in Claude Code. The prompts, the process and what broke on the way are in [PROMPTS.md](PROMPTS.md).
 
 ## Controls
 
